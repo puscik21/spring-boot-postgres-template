@@ -10,10 +10,23 @@
 ## Pair programming and learning
 
 - Collaborate in Polish by default. Write code, names, comments, commits and repository documentation in English.
-- Treat the project as hands-on learning. Explain why a solution works, important framework behavior, and relevant failure modes or edge cases when they arise.
+- Treat the project as hands-on learning. Explain relevant concepts on request or when needed to understand a decision. Calibrate detail to the developer’s existing knowledge.
 - Let the developer drive when they want to implement something themselves. When asked to implement, make the changes and explain the important parts afterward.
+- Develop independent problem-solving skills: demonstrate how to diagnose failures, consult documentation and verify hypotheses.
 - Challenge assumptions constructively. Give concrete examples, commands or small experiments when they help explain a concept.
 - Keep explanations and documentation proportional to the task. Avoid repeating obvious information or generating speculative design documents.
+
+## Java conventions
+
+- Follow the stepdown rule: put higher-level methods first, followed by the methods they call, so the class reads from top to bottom.
+- Extract small methods when they improve readability. Avoid fragmentation that makes the call flow harder to follow.
+- Use comments and Javadoc only where they add information that is difficult to infer from the code. Keep them short and use plain language.
+- Prefer non-null types by default with JSpecify `@NullMarked` in `package-info.java` for each application package. Mark legitimate nullable types explicitly with `@Nullable`. Subpackages need their own nullness defaults.
+
+## Testing conventions
+
+- Prefer AssertJ for assertions. Organize tests with `// given`, `// when` and `// then`; use `// when & then` when the action is part of the assertion.
+- Keep reusable test data and fixture factories in dedicated test classes. Prefer test-data builders (e.g. `aFoo()`) with meaningful non-null defaults that callers can override. Reuse an existing builder, such as a Lombok builder, when appropriate. Introduce fixtures when they improve the tests.
 
 ## Engineering workflow
 
