@@ -24,6 +24,7 @@ class ChangeMeApplicationTests {
 
     @Test
     void createsExampleSchema() {
+        // when & then
         assertThat(jdbcClient.sql("SELECT current_database()").query(String.class).single())
                 .isEqualTo(postgres.getDatabaseName());
 
