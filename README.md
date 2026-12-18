@@ -6,6 +6,7 @@
 - [ ] Rename the Java package `io.github.puscik21.changeme` and `ChangeMeApplication` (including its test). Adjust `group` in `build.gradle.kts` if needed.
 - [ ] Set the database name (`change_me_db`), user and password consistently in `compose.yaml` and `application.yaml`. Change the host port in both files if 5432 is already in use.
 - [ ] Replace the example Flyway migration and its integration test with your schema before first use. Add versioned migrations for subsequent changes to persistent databases.
+- [ ] After the first successful startup and verification, update the README for the new project and remove this checklist.
 
 ## Run and verify
 
