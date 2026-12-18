@@ -31,6 +31,7 @@
 ## Engineering workflow
 
 - Inspect Git status before editing and preserve existing user changes. Start new feature branches from the current `origin/main` and keep each PR focused on one implementation slice.
+- Create feature branches with `git switch --no-track -c <branch> origin/main` after fetching main. Verify with `git branch -vv` that a feature branch never tracks `origin/main`. On the first authorized push, set its upstream to the matching remote branch with `git push -u origin <branch>`.
 - Create a separate local commit for each completed, coherent requested change. Preserve commit history and leave pushing and merging to the developer unless explicitly requested.
 - Respect the existing Gradle, Spotless and CI configuration. Use `./gradlew spotlessApply` to format Java and `./gradlew check` to verify changes. Run relevant integration tests against real infrastructure using Testcontainers where practical.
 - Cover important behavior, including failure and concurrency cases where relevant. Report actual verification results and any remaining blockers.
