@@ -1,4 +1,4 @@
-package io.github.puscik21.template;
+package io.github.puscik21.changeme;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -13,7 +13,7 @@ import org.testcontainers.postgresql.PostgreSQLContainer;
 
 @Testcontainers
 @SpringBootTest
-class TemplateApplicationTests {
+class ChangeMeApplicationTests {
 
     @Container
     @ServiceConnection

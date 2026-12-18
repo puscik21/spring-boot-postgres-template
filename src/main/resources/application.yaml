@@ -1,9 +1,9 @@
 spring:
   application:
-    name: spring-boot-postgres-template
+    name: change-me
   datasource:
-    url: jdbc:postgresql://localhost:5432/app_db
-    username: app
+    url: jdbc:postgresql://localhost:5432/change_me_db
+    username: puscik
     password: local_dev_password
 
 management:

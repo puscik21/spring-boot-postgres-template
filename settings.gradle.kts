@@ -1,1 +1,1 @@
-rootProject.name = "spring-boot-postgres-template"
+rootProject.name = "change-me"
