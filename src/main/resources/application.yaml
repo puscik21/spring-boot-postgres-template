@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring-boot-postgres-template
+  datasource:
+    url: jdbc:postgresql://localhost:5432/app_db
+    username: app
+    password: local_dev_password
+
+management:
+  endpoint:
+    health:
+      show-components: always
